@@ -14,7 +14,7 @@ const { round } = util;
 // store info about the experiment session:
 let expName = 'ThreeSquared Tasks';  // from the Builder filename that created this script
 let expInfo = {
-    'Online ID': '0000',
+    'ID': '0000',
     'Session Number': '0',
 };
 let PILOTING = util.getUrlParameters().has('__pilotToken');
@@ -243,7 +243,7 @@ async function updateInfo() {
   
 
   
-  psychoJS.experiment.dataFileName = (("." + "/") + `data/${expInfo["Online ID"]}_${expName}_${expInfo["date"]}`);
+  psychoJS.experiment.dataFileName = (("." + "/") + `data/${expInfo["ID"]}_${expName}_${expInfo["date"]}`);
   psychoJS.experiment.field_separator = ',';
 
 

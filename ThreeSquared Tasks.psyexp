@@ -9,7 +9,7 @@
         <Param name="Incomplete URL" val="" valType="str" updates="None" plugin="None"/>
         <Param name="End Message" val="Thank you for your patience. You may close the task." valType="str" updates="None" plugin="None"/>
         <Param name="Resources" val="[&quot;stim/CorrectSFX.wav&quot;,&quot;stim/IncorrectSFX.wav&quot;]" valType="list" updates="None" plugin="None"/>
-        <Param name="runMode" val="0" valType="code" updates="None" plugin="None"/>
+        <Param name="runMode" val="1" valType="code" updates="None" plugin="None"/>
         <Param name="Use version" val="" valType="str" updates="None" plugin="None"/>
         <Param name="Enable Escape" val="True" valType="bool" updates="None" plugin="None"/>
         <Param name="rush" val="False" valType="bool" updates="None" plugin="None"/>
