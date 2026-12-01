@@ -1,17 +1,18 @@
-﻿/***************************** 
- * Mastersquared_Online *
- *****************************/
+﻿/*************************** 
+ * Threesquared Tasks *
+ ***************************/
 
 
 // store info about the experiment session:
-let expName = 'MasterSquared_Online';  // from the Builder filename that created this script
+let expName = 'ThreeSquared Tasks';  // from the Builder filename that created this script
 let expInfo = {
-    'Online ID': '0000',
+    'ID': '0000',
     'Session Number': '0',
 };
 let PILOTING = util.getUrlParameters().has('__pilotToken');
 
 // Start code blocks for 'Before Experiment'
+// Translating...
 // init psychoJS:
 const psychoJS = new PsychoJS({
   debug: true
@@ -234,7 +235,7 @@ async function updateInfo() {
   
 
   
-  psychoJS.experiment.dataFileName = (("." + "/") + `data/${expInfo["Online ID"]}_${expName}_${expInfo["date"]}`);
+  psychoJS.experiment.dataFileName = (("." + "/") + `data/${expInfo["ID"]}_${expName}_${expInfo["date"]}`);
   psychoJS.experiment.field_separator = ',';
 
 
@@ -268,7 +269,7 @@ var Fully_Congruent_Incorrect;
 var Fully_Incongruent_Incorrect;
 var StimCongruent_RespIncongruent_Incorrect;
 var StimIncongruent_RespCongruent_Incorrect;
-var StroopPracRepeats;
+var PracRepeats;
 var welcome_txt;
 var welcome_txt2;
 var begin_Stroop;
@@ -615,7 +616,7 @@ async function experimentInit() {
   StimCongruent_RespIncongruent_Incorrect = 0;
   StimIncongruent_RespCongruent_Incorrect = 0;
   
-  StroopPracRepeats = 0
+  PracRepeats = 0
   welcome_txt = new visual.TextStim({
     win: psychoJS.window,
     name: 'welcome_txt',
@@ -625,7 +626,7 @@ async function experimentInit() {
     pos: [0, 0.2], draggable: false, height: 0.08,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'),  opacity: undefined,
-    depth: -1.0 
+    depth: -2.0 
   });
   
   welcome_txt2 = new visual.TextStim({
@@ -637,13 +638,14 @@ async function experimentInit() {
     pos: [0, 0], draggable: false, height: 0.05,  wrapWidth: undefined, ori: 0.0,
     languageStyle: 'LTR',
     color: new util.Color('white'),  opacity: undefined,
-    depth: -2.0 
+    depth: -3.0 
   });
   
   begin_Stroop = new core.Keyboard({psychoJS: psychoJS, clock: new util.Clock(), waitForStart: true});
   
   // Initialize components for Routine "prac_instructions_Stroop"
   prac_instructions_StroopClock = new util.Clock();
+  // Translating...
   prac_instructions1_Stroop = new visual.TextStim({
     win: psychoJS.window,
     name: 'prac_instructions1_Stroop',
@@ -3782,6 +3784,9 @@ function welcomeRoutineBegin(snapshot) {
     routineTimer.reset();
     welcomeMaxDurationReached = false;
     // update component parameters for each repeat
+    // Run 'Begin Routine' code from save_platform
+    psychoJS.experiment.addData("Platform", "Online");
+    
     begin_Stroop.keys = undefined;
     begin_Stroop.rt = undefined;
     _begin_Stroop_allKeys = [];
@@ -3934,10 +3939,7 @@ function prac_instructions_StroopRoutineBegin(snapshot) {
     prac_instructions_StroopMaxDurationReached = false;
     // update component parameters for each repeat
     // Run 'Begin Routine' code from skipCode1_Stroop
-    if ((skipStroop === true)) {
-        continueRoutine = false;
-    }
-    
+    // Translating...
     begin_prac_Stroop.keys = undefined;
     begin_prac_Stroop.rt = undefined;
     _begin_prac_Stroop_allKeys = [];
@@ -3973,6 +3975,7 @@ function prac_instructions_StroopRoutineEachFrame() {
     t = prac_instructions_StroopClock.getTime();
     frameN = frameN + 1;// number of completed frames (so 0 is the first frame)
     // update/draw components on each frame
+    // Translating...
     
     // *prac_instructions1_Stroop* updates
     if (t >= 0.0 && prac_instructions1_Stroop.status === PsychoJS.Status.NOT_STARTED) {
@@ -4202,6 +4205,7 @@ function prac_instructions_StroopRoutineEnd(snapshot) {
         thisComponent.setAutoDraw(false);
       }
     });
+    // Translating...
     begin_prac_Stroop.stop();
     // Run 'End Routine' code from runningClock_Stroop
     runningClock.reset();
@@ -7748,7 +7752,6 @@ function finished_StroopRoutineEachFrame() {
 }
 
 
-var PracRepeats;
 function finished_StroopRoutineEnd(snapshot) {
   return async function () {
     //--- Ending Routine 'finished_Stroop' ---
@@ -14080,7 +14083,6 @@ function finished_SimonRoutineBegin(snapshot) {
     CompletionTime = (runningClock.getTime() / 60);
     psychoJS.experiment.addData("Completion Time", CompletionTime);
     psychoJS.experiment.addData("Task", "Simon");
-    psychoJS.experiment.addData("Platform", "Online");
     TotalCompletionTime = (globalClock.getTime() / 60);
     psychoJS.experiment.addData("Total Completion Time", TotalCompletionTime);
     
@@ -14234,6 +14236,7 @@ async function quitPsychoJS(message, isCompleted) {
   if (psychoJS.experiment.isEntryEmpty()) {
     psychoJS.experiment.nextEntry();
   }
+  // Translating...
   psychoJS.window.close();
   psychoJS.quit({message: message, isCompleted: isCompleted});
   
