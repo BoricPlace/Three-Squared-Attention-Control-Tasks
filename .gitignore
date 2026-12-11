@@ -41,3 +41,7 @@ Thumbs.db
 # lib files used for local debugging
 /lib/
 /html/lib/
+
+data/
+extras/data_cleaning/input
+extras/data_cleaning/clean_data
